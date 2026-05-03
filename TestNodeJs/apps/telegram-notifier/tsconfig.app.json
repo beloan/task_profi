@@ -1,0 +1,7 @@
+{
+  "extends": "../../tsconfig.build.json",
+  "compilerOptions": {
+    "outDir": "../../dist/apps/telegram-notifier"
+  },
+  "include": ["src/**/*.ts"]
+}
